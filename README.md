@@ -32,7 +32,7 @@ Os valores foram corrigidos e validados antes da construção das métricas.
 
 ### Overview
 
-![Overview](screenshots/overview.png)
+![Overview](screenshots/Overview.png)
 
 ### Produtos e Clientes
 
@@ -40,7 +40,7 @@ Os valores foram corrigidos e validados antes da construção das métricas.
 
 ### Região
 
-![Região](screenshots/regioes.png)
+![Regiões](screenshots/regioes.png)
 
 ## Principais Insights
 
